@@ -7,6 +7,7 @@ A personal collection of reusable React components built from scratch.
 | Component | Description |
 |-----------|-------------|
 | **OTPInput** | A multi-field OTP/verification code input with auto-advance, paste support, and keyboard navigation. |
+| **Star Rating** | An interactive star rating input with hover preview, half-star support, and customizable scale.  |
  
 ## Getting Started
  
